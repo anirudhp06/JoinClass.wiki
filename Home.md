@@ -32,7 +32,7 @@ both use list as of storing the info about subject, the `links` variable holds t
 At first Edit the `subject_name` var with all your subjects and after that edit the `links` var.
 
 To get the permanent link of particular class head over to your google classroom and navigate to the subject and at left you might see
-option pop-up 'join class' ![Something like this](https://imgur.com/a/mhQeqT3) click on 3 dot and click on 'copy link' and paste it in the link variable list,
+option pop-up 'join class' refer this image-> https://imgur.com/a/mhQeqT3 click on 3 dot and click on 'copy link' and paste it in the link variable list,
  
 NOTE: Always make sure that subject name in var `subject_name` always corresponds with the link associated with the subject in var `links`, if it doesn't match then you might join other class.
 
